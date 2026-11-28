@@ -49,11 +49,4 @@ After work I build small AI tools on Cloudflare and try hard to keep them on fre
 
 …plus Claude Code and Codex, every single day.
 
-### 🐍 my contributions, eaten
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rasoulveisi/rasoulveisi/output/snake-dark.svg">
-  <img alt="Snake eating my contribution graph" src="https://raw.githubusercontent.com/rasoulveisi/rasoulveisi/output/snake.svg">
-</picture>
-
 <p align="center"><sub><code>$ exit</code> 👋</sub></p>
