@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="310" viewBox="0 0 860 310" role="img" aria-label="Terminal: rasoul veisi, full-stack dev, half product, half code">
+  <style>
+    text { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace; font-size: 16px; fill: #e6edf3; }
+    .t { font-size: 13px; fill: #8b949e; }
+    .p { fill: #3fb950; font-weight: 700; }
+    .o { fill: #8b949e; }
+    .k { fill: #58a6ff; }
+    .s { fill: #484f58; }
+    .h { fill: #e6edf3; font-weight: 600; }
+    .y { fill: #d29922; }
+  </style>
+  <defs>
+    <clipPath id="c1"><rect x="20" y="52" height="28" width="0"><animate attributeName="width" from="0" to="110" begin="0.3s" dur="0.6s" fill="freeze"/></rect></clipPath>
+    <clipPath id="c3"><rect x="20" y="118" height="28" width="0"><animate attributeName="width" from="0" to="170" begin="1.5s" dur="0.8s" fill="freeze"/></rect></clipPath>
+    <clipPath id="c5"><rect x="20" y="184" height="28" width="0"><animate attributeName="width" from="0" to="130" begin="2.9s" dur="0.6s" fill="freeze"/></rect></clipPath>
+  </defs>
+
+  <rect x="1" y="1" width="858" height="308" rx="12" fill="#0d1117" stroke="#30363d"/>
+  <rect x="1" y="1" width="858" height="36" rx="12" fill="#161b22"/>
+  <rect x="1" y="22" width="858" height="15" fill="#161b22"/>
+  <line x1="1" y1="37" x2="859" y2="37" stroke="#30363d"/>
+  <circle cx="24" cy="19" r="6" fill="#ff5f56"/>
+  <circle cx="44" cy="19" r="6" fill="#ffbd2e"/>
+  <circle cx="64" cy="19" r="6" fill="#27c93f"/>
+  <text class="t" x="430" y="24" text-anchor="middle">rasoul@yerevan: ~</text>
+
+  <text x="28" y="72" clip-path="url(#c1)"><tspan class="p">$</tspan> whoami</text>
+  <text x="28" y="100" opacity="0" class="o">rasoul veisi <tspan class="s">·</tspan> full-stack dev <tspan class="s">·</tspan> <tspan class="h">half product, half code</tspan>
+    <animate attributeName="opacity" from="0" to="1" begin="1.0s" dur="0.3s" fill="freeze"/></text>
+
+  <text x="28" y="138" clip-path="url(#c3)"><tspan class="p">$</tspan> cat stack.txt</text>
+  <text x="28" y="166" opacity="0"><tspan class="k">angular</tspan> <tspan class="s">·</tspan> <tspan class="k">typescript</tspan> <tspan class="s">·</tspan> <tspan class="k">c#/.net</tspan> <tspan class="s">·</tspan> <tspan class="k">postgres</tspan> <tspan class="s">·</tspan> <tspan class="k">rabbitmq</tspan> <tspan class="s">·</tspan> <tspan class="k">cloudflare</tspan>
+    <animate attributeName="opacity" from="0" to="1" begin="2.4s" dur="0.3s" fill="freeze"/></text>
+
+  <text x="28" y="204" clip-path="url(#c5)"><tspan class="p">$</tspan> ./now.sh</text>
+  <text x="28" y="232" opacity="0" class="o">shipping pharmacy software <tspan class="y">Dutch pharmacies</tspan> use every day
+    <animate attributeName="opacity" from="0" to="1" begin="3.6s" dur="0.3s" fill="freeze"/></text>
+
+  <text x="28" y="270" opacity="0"><tspan class="p">$</tspan>
+    <animate attributeName="opacity" from="0" to="1" begin="3.9s" dur="0.1s" fill="freeze"/></text>
+  <rect x="48" y="256" width="9" height="18" fill="#3fb950" opacity="0">
+    <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.01;0.5;0.51" dur="1s" begin="3.9s" repeatCount="indefinite"/>
+  </rect>
+</svg>
